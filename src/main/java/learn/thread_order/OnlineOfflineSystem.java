@@ -13,7 +13,7 @@ public class OnlineOfflineSystem {
         readData.start();
 
         // Corrigir loop eterno tornando a thread daemon
-        // syncData.setDaemon(true);
+         syncData.setDaemon(true);
 
         syncData.start();
     }
