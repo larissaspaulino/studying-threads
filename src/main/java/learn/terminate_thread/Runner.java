@@ -12,15 +12,14 @@ public class Runner implements Runnable {
     @Override
     public void run() {
         System.out.println(runner + " running...");
-        System.out.println("Winner: " + runner);
+//        System.out.println("Winner: " + runner);
 
         // Checar se algum corredor encerrou
-//        while (!race.isFinished()) {
-//            race.setFinished(true);
-//            System.out.println("Winner: " + runner);
+        while (!race.isFinished()) { // a task que passar aqui primeiro, seta finished = true
+            race.setFinished(true);
+            System.out.println("Winner: " + runner);
             return;
-//        }
-//        System.out.println(runner + " lost :(");
-
+        }
+        System.out.println(runner + " lost :(");
     }
 }
