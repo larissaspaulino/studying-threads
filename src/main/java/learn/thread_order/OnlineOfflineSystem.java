@@ -5,7 +5,7 @@ public class OnlineOfflineSystem {
         Data data = new Data();
 
         // Comentar para simular loop eterno no Sync
-        data.setOutOfSync(true);
+//        data.setOutOfSync(true);
 
         Thread readData = new Thread(new ReadDataThread(data), "ReadDataThread");
         Thread syncData = new Thread(new SyncDataThread(data), "SyncDataThread");
